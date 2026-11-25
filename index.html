@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kota Ravindra Reddy</title>
+  <meta name="description" content="Software and hardware projects by Kota Ravindra Reddy.">
+  <!-- Link preview when shared on LinkedIn/WhatsApp. Replace the URL after deploying. -->
+  <meta property="og:title" content="Kota Ravindra Reddy">
+  <meta property="og:description" content="Software and hardware projects: ML, robotics, full-stack.">
+  <meta property="og:image" content="https://spideypotter.github.io/images/me.jpg">
+  <meta property="og:url" content="https://spideypotter.github.io/">
+  <link rel="icon" href="images/me.webp">
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+  <main>
+
+    <!-- ========== ABOUT ========== -->
+    <header class="intro">
+      <img class="avatar" src="images/me.webp" width="480" height="480" fetchpriority="high" alt="Photo of Kota Ravindra Reddy">
+      <div>
+        <h1>Kota Ravindra Reddy</h1>
+        <p class="tagline">I build software, ML systems and the hardware to go with them.</p>
+        <p class="status">Open to SDE internships and full-time roles (2027).</p>
+        <p class="links">
+          <a href="https://github.com/SpideyPotter">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/ravindra-reddy-a59498283/">LinkedIn</a> ·
+          <a href="mailto:ravindrareddy.kota.23cse@bmu.edu.in">Email</a> ·
+          <a href="resume.pdf">Résumé</a>
+        </p>
+      </div>
+    </header>
+
+    <!-- ========== TIMELINE: experience + education ========== -->
+    <!-- To add an entry: copy one <div class="tl-item"> block. Newest goes on top. -->
+    <section class="timeline">
+
+      <div class="tl-item">
+        <div class="tl-date">2026</div>
+        <img class="tl-logo" src="images/bmu.webp" width="120" height="105" alt="BML Munjal University logo">
+        <div class="tl-body">
+          <p>I was a <strong>Research Assistant</strong> with Dr. Manisha Saini at BML Munjal University (May – Jul 2026), working on <strong>AgriConnect</strong>, a web and mobile app that detects crop disease for farmers. I trained lightweight YOLOv8 detectors that reach 95.9% mAP@50 on sugarcane health and 80.3% on tomato disease (7 classes) with 21.5% fewer parameters than YOLOv8n. I also profiled the Flutter on-device pipeline and cut offline diagnosis from 850 ms to 250 ms on a Snapdragon 865 phone.</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-date">2025</div>
+        <img class="tl-logo" src="images/iitk.webp" width="119" height="120" alt="IIT Kanpur logo">
+        <div class="tl-body">
+          <p>I was a <strong>Flutter Developer Intern</strong> at the YRRNA Systems Lab, IIT Kanpur (May – Jul 2025). I integrated routing-table utilities into the communication module of the Brihaspati-4 Online Marketplace and tested sub-second message delivery between P2P nodes over direct and relay-assisted connections. I also wrote unit and integration tests and deployed test nodes on Google Cloud.</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-date">2023 – 2027</div>
+        <img class="tl-logo" src="images/bmu.webp" width="120" height="105" alt="BML Munjal University logo">
+        <div class="tl-body">
+          <p>I'm doing my <strong>B.Tech in Computer Science and Engineering</strong> at BML Munjal University, with a CGPA of 9.01 / 10 on a 100% Dean's Scholarship. Outside class I'm Operations Lead of the Robotics Club, where we've run 5 workshops for 200+ students, and our team won <strong>Robothon 2026</strong>.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ========== SOFTWARE PROJECTS ========== -->
+    <!-- To add a project: copy one <article> block and edit it. -->
+    <section>
+      <h2>Software</h2>
+
+      <article class="project">
+        <img src="images/carla-drive.webp" width="1360" height="765" loading="lazy" decoding="async" alt="The trained model driving in the CARLA simulator">
+        <div class="project-head">
+          <h3>Learning to Drive in CARLA: Behavioral Cloning + SAC</h3>
+          <span class="date">2026</span>
+        </div>
+        <p>Final-year project. We recorded 64 human demonstration drives on our own sim rig, trained a behavioral cloning model, then post-trained it with Soft Actor-Critic. Route completion went from about 58% with BC alone to over 99% after SAC.</p>
+        <p class="tags">Python · CARLA · PyTorch · Reinforcement learning</p>
+        <p class="project-links">
+          <a href="https://github.com/SpideyPotter/Reinforcement_Learning_in_Carla">Code</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Leetify: LeetCode Recommendation Platform</h3>
+          <span class="date">2026</span>
+        </div>
+        <p>Recommends practice problems based on your solving history, topic gaps, difficulty and what needs review. An offline Python pipeline builds a nearest-neighbor graph across 3,308 problems using TF-IDF and topic overlap, served through a Go REST API. The API and MongoDB run in Docker on AWS EC2 behind CloudFront, and the React frontend is on Vercel.</p>
+        <p class="tags">Go · React · TypeScript · MongoDB · Python · Docker · AWS</p>
+        <p class="project-links">
+          <a href="https://leetify-seven.vercel.app/login">Demo</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>AutoMl: Reproducible Object-Detection Studies on Kubernetes GPUs</h3>
+          <span class="date">2026</span>
+        </div>
+        <p>A system that goes from a dataset link to an analysed leaderboard on any Kubernetes GPU cluster. It converts the data, schedules training runs, streams metrics, diagnoses failures and writes a study report. We ran a 15-run study (YOLO11n, YOLOv8n, RT-DETR-L, Faster R-CNN) on a single H200 MIG slice without admin rights. Written up as a research paper.</p>
+        <p class="tags">Kubernetes · Python · YOLO · RT-DETR · MLOps</p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>CareerPilot: AI Job-Application Assistant</h3>
+          <span class="date">2026</span>
+        </div>
+        <p>A multi-agent career assistant. You save a verified profile and résumé. The backend collects job listings and scores how well you fit each one. It then opens the real application form, fills it only with verified answers, and lets you review the exact submission before anything is sent. It never invents answers: missing facts go back to you.</p>
+        <p class="tags">Python · Google ADK · CrewAI · A2A · MCP · Playwright</p>
+        <p class="project-links">
+          <a href="https://github.com/SpideyPotter/careerpilot">Code</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>BMU Attendance Widget</h3>
+          <span class="date">2025 – 2026</span>
+        </div>
+        <p>Native apps and home-screen widgets that show BML Munjal students their overall and per-subject attendance from the university portal. Runs on iPhone, Apple Silicon Mac and Android. It caches data on the device and rate-limits refreshes so it doesn't hammer the portal.</p>
+        <p class="tags">Swift · SwiftUI · WidgetKit · Kotlin · Android</p>
+        <p class="project-links">
+          <a href="https://github.com/SpideyPotter/Attendance-Widget">Code</a>
+          <a href="https://github.com/SpideyPotter/Attendance-Widget/releases/tag/v1.1.3">Download (macOS)</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>HTTP Server from Scratch</h3>
+          <span class="date">2026</span>
+        </div>
+        <p>An HTTP server written in C++ using raw POSIX sockets, without libraries. It parses requests and serves several clients at once with threads.</p>
+        <p class="tags">C++ · Sockets · Multithreading</p>
+      </article>
+    </section>
+
+    <!-- ========== HARDWARE PROJECTS ========== -->
+    <section>
+      <h2>Hardware</h2>
+
+      <article class="project">
+        <img src="images/sim-rig.webp" width="1000" height="1250" loading="lazy" decoding="async" alt="Home-built driving sim rig with steering wheel and pedals">
+        <div class="project-head">
+          <h3>Force-Feedback Driving Sim Rig</h3>
+          <span class="date">2026</span>
+        </div>
+        <p>A steering wheel and pedals we built ourselves to collect high-rate driver data. It's made of wood, with a DC motor on a belt drive for force feedback, an AS5600 magnetic encoder for steering, a potentiometer accelerator and a load-cell brake. One STM32 Blue Pill reads everything and shows up on the PC as a USB joystick that drives CARLA. Parts cost about ₹2,000.</p>
+        <p class="tags">STM32 · PlatformIO · AS5600 · HX711 load cell · KiCad · 3D CAD</p>
+        <p class="project-links">
+          <a href="https://github.com/SpideyPotter/custom-sim-rig">Code &amp; CAD</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Autonomous Car Bot</h3>
+          <span class="date">2025</span>
+        </div>
+        <p>A small self-driving car running the NVIDIA PilotNet CNN on a Raspberry Pi 5. It does real-time inference at 31 FPS with 32 ms latency. Trained with behavioral cloning on our own track, using synthetic augmentation to reduce steering bias in the data (validation loss 0.059).</p>
+        <p class="tags">Python · Raspberry Pi 5 · PilotNet · OpenCV · Roboflow</p>
+        <p class="project-links">
+          <a href="https://drive.google.com/file/d/1eNZt-KaEbiIF03Mt7v66SqcixGlW247B/view?usp=sharing">Demo</a>
+        </p>
+      </article>
+      <article class="project">
+        <div class="project-head">
+          <h3>RoverDrive: ESP32 Robot with PS5 and Android Control</h3>
+          <span class="date">2026</span>
+        </div>
+        <p>A two-motor ESP32 robot you drive over Bluetooth with a PS5 DualSense controller or a custom Android app I built from scratch. It has proportional throttle and steering, pivot turns, a boost button, tunable acceleration ramps, and a button that swaps which end is the front.</p>
+        <p class="tags">ESP32 · L298N · C++ · Java · Android · Bluetooth</p>
+        <p class="project-links">
+          <a href="https://github.com/SpideyPotter/esp32-app-bot">Android app &amp; firmware</a>
+          <a href="https://github.com/SpideyPotter/ps5-bot">PS5 version</a>
+        </p>
+      </article>
+    </section>
+
+    <!-- ========== OPEN SOURCE ========== -->
+    <section>
+      <h2>Open Source</h2>
+      <ul class="plain-list">
+        <li><a href="https://github.com/tata1mg/catalyst-core/pull/555">tata1mg/catalyst-core</a>: Android tests guarding AI system prompts without attachments (merged)</li>
+        <li><a href="https://github.com/earthpulse/eotdl/pull/335">earthpulse/eotdl</a>: fixed auth login in headless and SSH environments (merged)</li>
+        <li><a href="https://github.com/fulvius31/wifi-wps-wpa-tester-opensource/pull/11">wifi-wps-wpa-tester-opensource</a>: fixed extraction of WPS helper binaries (merged)</li>
+        <li><a href="https://github.com/Nano-AI/leetui/pull/3">Nano-AI/leetui</a>: keep study-plan context on submissions (open)</li>
+      </ul>
+    </section>
+    <!-- ========== SKILLS ========== -->
+    <section>
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt><dd>C++, Go, Python, JavaScript, TypeScript, SQL, Dart, Swift</dd>
+        <dt>Frameworks</dt><dd>React, Node.js, Express, Flutter, SwiftUI, OpenCV, TensorFlow, PyTorch</dd>
+        <dt>Databases</dt><dd>MongoDB, PostgreSQL, MySQL</dd>
+        <dt>Cloud &amp; tools</dt><dd>Git, Docker, Kubernetes, Linux, AWS (EC2, CloudFront), GCP, Vercel</dd>
+        <dt>Hardware</dt><dd>STM32, Arduino, ESP32, Raspberry Pi, KiCad, CAD / 3D printing</dd>
+      </dl>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section>
+      <h2>Certifications</h2>
+      <ul class="plain-list">
+        <li>Advanced Machine Learning and Deep Learning, Coursera</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>© 2026 Kota Ravindra Reddy</p>
+    </footer>
+
+  </main>
+</body>
+</html>
