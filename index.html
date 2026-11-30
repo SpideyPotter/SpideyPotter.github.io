@@ -11,9 +11,30 @@
   <meta property="og:image" content="https://spideypotter.github.io/images/me.jpg">
   <meta property="og:url" content="https://spideypotter.github.io/">
   <link rel="icon" href="images/me.webp">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
+  <!-- Theme switcher: pure CSS (radio buttons + :has() in style.css). -->
+  <fieldset class="theme-switch">
+    <legend>Theme</legend>
+    <input type="radio" name="theme" id="theme-light" checked>
+    <label for="theme-light" title="Light">☀️</label>
+    <input type="radio" name="theme" id="theme-dark">
+    <label for="theme-dark" title="Dark">🌙</label>
+    <input type="radio" name="theme" id="theme-drunk">
+    <label for="theme-drunk" title="Drunk mode">🥴</label>
+  </fieldset>
+  <!-- Remember the chosen theme across reloads (optional; CSS works without it). -->
+  <script>
+    try {
+      var saved = document.getElementById("theme-" + localStorage.getItem("theme"));
+      if (saved) saved.checked = true;
+      document.querySelector(".theme-switch").addEventListener("change", function (e) {
+        localStorage.setItem("theme", e.target.id.replace("theme-", ""));
+      });
+    } catch (e) {}
+  </script>
+
   <main>
 
     <!-- ========== ABOUT ========== -->
