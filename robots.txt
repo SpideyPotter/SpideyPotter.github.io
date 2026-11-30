@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spideypotter.github.io/sitemap.xml
